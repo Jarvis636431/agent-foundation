@@ -1,0 +1,46 @@
+frontend/apps/a13n-console/src/i18n/locales/ko.json
+  s_7414cf24cafae4::t_0d0d1762bf176f 121
+frontend/apps/a13n-console/src/i18n/locales/en.json
+  s_7414cf24cafae4::t_0d0d1762bf176f 121
+frontend/apps/a13n-console/src/features/traces/page.tsx
+  s_7414cf24cafae4::t_81109fe05b5452 189,191,196
+  s_7414cf24cafae4::t_bd88570566f40a 182-183,472,517,519,559,565
+  s_7414cf24cafae4::t_18befbfe06da36 186
+  s_7414cf24cafae4::t_a81380dde0dc5a 178-181,184-185,187-188,400,458,463,471
+frontend/apps/a13n-console/src/features/traces/pages.test.tsx
+  s_7414cf24cafae4::t_0d0d1762bf176f 1521-1523
+  s_7414cf24cafae4::t_81109fe05b5452 1524
+  s_7414cf24cafae4::t_bd88570566f40a 1557,1564,1578
+frontend/apps/a13n-console/src/i18n/locales/ja.json
+  s_7414cf24cafae4::t_0d0d1762bf176f 121
+frontend/apps/a13n-console/src/i18n/locales/de.json
+  s_7414cf24cafae4::t_0d0d1762bf176f 121
+frontend/apps/a13n-console/src/i18n/locales/hi.json
+  s_7414cf24cafae4::t_0d0d1762bf176f 122
+frontend/apps/a13n-console/src/i18n/locales/zh-CN.json
+  s_7414cf24cafae4::t_0d0d1762bf176f 121
+spec/frontend/console.md
+  s_7414cf24cafae4::t_577c3eb94dd99b 285
+frontend/apps/a13n-console/src/i18n/locales/pt-BR.json
+  s_7414cf24cafae4::t_0d0d1762bf176f 121
+frontend/apps/a13n-console/src/i18n/locales/es.json
+  s_7414cf24cafae4::t_0d0d1762bf176f 121
+frontend/apps/a13n-console/src/i18n/locales/fr.json
+  s_7414cf24cafae4::t_0d0d1762bf176f 121
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.7",
+  "base_commit_sha": "68ef3af598481a4ef73ea4b9dca5ea02934cfc87",
+  "prompts": {},
+  "sessions": {
+    "s_7414cf24cafae4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20d7d-54d8-7152-a6da-0333602e5a19",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Jarvis <mengda636431@gmail.com>"
+    }
+  }
+}
