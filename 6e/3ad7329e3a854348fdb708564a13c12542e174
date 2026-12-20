@@ -1,0 +1,48 @@
+frontend/apps/a13n-console/src/i18n/locales/pt-BR.json
+  s_7414cf24cafae4::t_8dca18be529e29 1626
+frontend/apps/a13n-console/src/i18n/locales/fr.json
+  s_7414cf24cafae4::t_8dca18be529e29 1626
+frontend/apps/a13n-console/src/features/findings/analyze-dialog.tsx
+  s_7414cf24cafae4::t_3b6f45f286f04d 88-90,93-95,97-105,114-116,119,194,336,423-426,446-451
+  s_7414cf24cafae4::t_8dca18be529e29 49-57,64,69,91,113,117,121,123-130,328,375,382
+  s_7414cf24cafae4::t_ba1569a6145d74 85-87,337-347
+frontend/apps/a13n-console/src/i18n/locales/ko.json
+  s_7414cf24cafae4::t_8dca18be529e29 1593
+frontend/apps/a13n-console/src/i18n/locales/es.json
+  s_7414cf24cafae4::t_8dca18be529e29 1626
+frontend/apps/a13n-console/src/i18n/locales/hi.json
+  s_7414cf24cafae4::t_8dca18be529e29 1610
+spec/frontend/console.md
+  s_7414cf24cafae4::t_8dca18be529e29 322
+frontend/apps/a13n-console/src/features/traces/pages.test.tsx
+  s_7414cf24cafae4::t_ba1569a6145d74 22-26
+  s_7414cf24cafae4::t_f346c6f24ab69e 34,1620-1626,1650-1655,1657-1658,1665
+  s_7414cf24cafae4::t_3b6f45f286f04d 1627-1649,1656,1659-1664
+frontend/apps/a13n-console/src/features/traces/page.tsx
+  s_7414cf24cafae4::t_ec346992135932 264-272,291-310,441-444,461-463
+  s_7414cf24cafae4::t_8dca18be529e29 24,44,150-151,153,262-263,440,445-447,456-460,464-466
+frontend/apps/a13n-console/src/i18n/locales/de.json
+  s_7414cf24cafae4::t_8dca18be529e29 1609
+frontend/apps/a13n-console/src/i18n/locales/en.json
+  s_7414cf24cafae4::t_8dca18be529e29 1609
+frontend/apps/a13n-console/src/i18n/locales/zh-CN.json
+  s_7414cf24cafae4::t_3b6f45f286f04d 1864
+frontend/apps/a13n-console/src/i18n/locales/ja.json
+  s_7414cf24cafae4::t_8dca18be529e29 1593
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.7",
+  "base_commit_sha": "6e3ad7329e3a854348fdb708564a13c12542e174",
+  "prompts": {},
+  "sessions": {
+    "s_7414cf24cafae4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20d7d-54d8-7152-a6da-0333602e5a19",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Jarvis <mengda636431@gmail.com>"
+    }
+  }
+}
